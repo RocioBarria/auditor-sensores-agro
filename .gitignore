@@ -1,0 +1,22 @@
+# Entorno y archivos temporales de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Resultados que genera la aplicación
+resultados_auditoria/
+perfiles/
+datos/pruebas/
+analisis/salida/
+
+# Versión portable (se publica aparte, en Releases)
+portable/
+build/
+dist/
+*.zip
+
+# Archivos del sistema y de R
+Thumbs.db
+desktop.ini
+.Rhistory
+.RData

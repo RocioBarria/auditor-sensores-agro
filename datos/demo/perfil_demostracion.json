@@ -1,0 +1,26 @@
+{
+  "nombre": "Demostración telemetría IoT",
+  "autor": "Prueba de la aplicación",
+  "descripcion": "Nodos de un mismo lote. Habilita la comparación entre sensores con una discrepancia máxima de 3 °C.",
+  "catalogo": {
+    "temperatura_aire": {
+      "unidad": "°C",
+      "min": -30,
+      "max": 55,
+      "salto_max": 20,
+      "horas_sin_cambio": 6,
+      "diferencia_vecinos": 3,
+      "fuente": "Valores de demostración",
+      "buscar": [
+        "temp",
+        "temperatur*"
+      ],
+      "excluir": [
+        "f",
+        "fahrenheit",
+        "k",
+        "kelvin"
+      ]
+    }
+  }
+}

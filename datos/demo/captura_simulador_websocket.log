@@ -1,0 +1,59 @@
+Connected to ws://localhost:8000/ws
+Sending: {'temperature': 21.67, 'timestamp': '2026-11-24T01:20:57.942603'}
+Server response: Received data: 21.67 at 2026-11-24T01:20:57.942603
+Sending: {'temperature': 29.12, 'timestamp': '2026-11-24T01:20:59.944905'}
+Server response: Received data: 29.12 at 2026-11-24T01:20:59.944905
+Sending: {'temperature': 27.27, 'timestamp': '2026-11-24T01:21:01.956217'}
+Server response: Received data: 27.27 at 2026-11-24T01:21:01.956217
+Sending: {'temperature': 24.97, 'timestamp': '2026-11-24T01:21:03.967978'}
+Server response: Received data: 24.97 at 2026-11-24T01:21:03.967978
+Sending: {'temperature': 29.95, 'timestamp': '2026-11-24T01:21:05.972958'}
+Server response: Received data: 29.95 at 2026-11-24T01:21:05.972958
+Sending: {'temperature': 20.42, 'timestamp': '2026-11-24T01:21:07.978543'}
+Server response: Received data: 20.42 at 2026-11-24T01:21:07.978543
+Sending: {'temperature': 20.04, 'timestamp': '2026-11-24T01:21:09.991749'}
+Server response: Received data: 20.04 at 2026-11-24T01:21:09.991749
+Sending: {'temperature': 27.41, 'timestamp': '2026-11-24T01:21:12.004227'}
+Server response: Received data: 27.41 at 2026-11-24T01:21:12.004227
+Sending: {'temperature': 23.64, 'timestamp': '2026-11-24T01:21:14.013507'}
+Server response: Received data: 23.64 at 2026-11-24T01:21:14.013507
+Sending: {'temperature': 21.75, 'timestamp': '2026-11-24T01:21:16.016325'}
+Server response: Received data: 21.75 at 2026-11-24T01:21:16.016325
+Sending: {'temperature': 21.82, 'timestamp': '2026-11-24T01:21:18.009307'}
+Server response: Received data: 21.82 at 2026-11-24T01:21:18.009307
+Sending: {'temperature': 29.2, 'timestamp': '2026-11-24T01:21:20.021209'}
+Server response: Received data: 29.2 at 2026-11-24T01:21:20.021209
+Sending: {'temperature': 27.69, 'timestamp': '2026-11-24T01:21:22.037833'}
+Server response: Received data: 27.69 at 2026-11-24T01:21:22.037833
+Sending: {'temperature': 26.29, 'timestamp': '2026-11-24T01:21:24.049302'}
+Server response: Received data: 26.29 at 2026-11-24T01:21:24.049302
+Sending: {'temperature': 23.73, 'timestamp': '2026-11-24T01:21:26.060373'}
+Server response: Received data: 23.73 at 2026-11-24T01:21:26.060373
+Sending: {'temperature': 26.85, 'timestamp': '2026-11-24T01:21:28.073359'}
+Server response: Received data: 26.85 at 2026-11-24T01:21:28.073359
+Sending: {'temperature': 25.46, 'timestamp': '2026-11-24T01:21:30.086329'}
+Server response: Received data: 25.46 at 2026-11-24T01:21:30.086329
+Sending: {'temperature': 26.85, 'timestamp': '2026-11-24T01:21:32.097594'}
+Server response: Received data: 26.85 at 2026-11-24T01:21:32.097594
+Sending: {'temperature': 21.08, 'timestamp': '2026-11-24T01:21:34.115995'}
+Server response: Received data: 21.08 at 2026-11-24T01:21:34.115995
+Sending: {'temperature': 21.39, 'timestamp': '2026-11-24T01:21:36.118933'}
+Server response: Received data: 21.39 at 2026-11-24T01:21:36.118933
+Sending: {'temperature': 26.38, 'timestamp': '2026-11-24T01:21:38.122360'}
+Server response: Received data: 26.38 at 2026-11-24T01:21:38.122360
+Sending: {'temperature': 22.46, 'timestamp': '2026-11-24T01:21:40.135012'}
+Server response: Received data: 22.46 at 2026-11-24T01:21:40.135012
+Sending: {'temperature': 24.85, 'timestamp': '2026-11-24T01:21:42.149221'}
+Server response: Received data: 24.85 at 2026-11-24T01:21:42.149221
+Sending: {'temperature': 21.88, 'timestamp': '2026-11-24T01:21:44.160871'}
+Server response: Received data: 21.88 at 2026-11-24T01:21:44.160871
+Sending: {'temperature': 28.4, 'timestamp': '2026-11-24T01:21:46.171503'}
+Server response: Received data: 28.4 at 2026-11-24T01:21:46.171503
+Sending: {'temperature': 23.37, 'timestamp': '2026-11-24T01:21:48.184429'}
+Server response: Received data: 23.37 at 2026-11-24T01:21:48.184429
+Sending: {'temperature': 28.4, 'timestamp': '2026-11-24T01:21:50.196491'}
+Server response: Received data: 28.4 at 2026-11-24T01:21:50.196491
+Sending: {'temperature': 21.19, 'timestamp': '2026-11-24T01:21:52.211600'}
+Server response: Received data: 21.19 at 2026-11-24T01:21:52.211600
+Sending: {'temperature': 28.69, 'timestamp': '2026-11-24T01:21:54.224072'}
+Server response: Received data: 28.69 at 2026-11-24T01:21:54.224072

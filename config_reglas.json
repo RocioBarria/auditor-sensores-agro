@@ -1,0 +1,56 @@
+{
+  "_ayuda": ["Catalogo base. Conviene NO editarlo: los perfiles propios se crean desde la pestana Reglas de la aplicacion.", "ATENCION: los umbrales son PROVISORIOS. Reemplazarlos por valores de una fuente citable (por ejemplo SMN o INTA).", "min / max: rango FISICO (fuera de el, el dato no es creible).", "min_esperado / max_esperado: rango ESPERADO para un cultivo o zona (fuera de el, es inusual pero posible).", "salto_max: mayor cambio aceptado entre dos lecturas seguidas. horas_sin_cambio: tiempo maximo repitiendo el mismo valor.", "null o ausente = no se controla. fuente: de donde sale el umbral.", "En 'buscar', una frase coincide si TODAS sus palabras estan en el nombre de la columna. El * significa 'empieza con'.", "Gana la primera variable que coincide: las mas especificas van primero.", "distancia_max_vecinos_km: distancia a partir de la cual dos estaciones no se consideran comparables (aviso, provisorio)."],
+  "general": {"valores_faltantes": ["", "NA", "N/A", "NAN", "NULL", "NONE", "S/D", "SD", "SIN DATO", "-", "--", "-999", "-9999"], "tolerancia_futuro_horas": 24, "hueco_factor": 1.5, "salto_no_aplica_si_hueco_mayor_a": 3, "replay_filas_bloque": 12, "replay_min_distintas": 8, "replay_filas_bloque_multivariable": 3, "replay_min_distintas_multivariable": 3, "separador_csv_salida": ",", "habitual_desvios": 8, "distancia_max_vecinos_km": 50},
+  "columnas": {"fecha": ["timestamp", "datetime", "fecha hora", "fecha", "date", "created at", "recorded at", "time", "tiempo", "momento", "ts"], "hora": ["hora", "hour", "time", "hr"], "anio": ["year", "anio", "ano"], "mes": ["month", "mes", "mo"], "dia": ["day", "dia", "dy"], "dia_del_anio": ["doy", "dia juliano", "dia_del_anio"], "id_sensor": ["sensor id", "id sensor", "client id", "device id", "id dispositivo", "device", "dispositivo", "estacion", "station", "nodo", "node", "deveui", "mac", "sensor", "id lote", "lote", "nombre"], "tipo": ["tipo", "variable", "parametro", "parameter", "magnitud", "measurement", "sensor type", "tipo sensor"], "valor": ["valor", "value", "lectura", "reading", "medicion"], "no_medidas": ["id", "index", "indice", "nro", "numero", "lat*", "lon", "long", "longitud", "longitude", "elev*", "altitud", "altitude", "codigo", "code", "campos extra"]},
+  "variables_agro": {
+    "heliofania_relativa": {"buscar": ["heliofania relativa"], "unidad": "%", "min": 0, "max": 100, "salto_max": null, "fuente": "Provisorio, sin referencia"},
+    "heliofania": {"buscar": ["heliofania"], "unidad": "horas/dia", "min": 0, "max": 24, "salto_max": null, "fuente": "Provisorio, sin referencia"},
+    "follaje_mojado": {"buscar": ["follaje mojado"], "unidad": "horas/dia", "min": 0, "max": 24, "salto_max": null, "fuente": "Provisorio, sin referencia"},
+    "horas_frio": {"buscar": ["horas frio"], "excluir": ["acumuladas", "acumulado", "acum"], "unidad": "horas/dia", "min": 0, "max": 24, "salto_max": null, "fuente": "Provisorio, sin referencia"},
+    "temperatura_suelo": {"buscar": ["temp* suelo", "soil temp*", "temp* soil", "ts10"], "excluir": ["f", "fahrenheit", "k", "kelvin"], "unidad": "°C", "min": -20, "max": 70, "salto_max": 15, "horas_sin_cambio": 240, "fuente": "Provisorio, sin referencia"},
+    "punto_rocio": {"buscar": ["rocio", "dew*", "t2mdew"], "excluir": ["f", "fahrenheit", "k", "kelvin"], "unidad": "°C", "min": -40, "max": 35, "salto_max": 20, "horas_sin_cambio": 24, "fuente": "Provisorio, sin referencia"},
+    "temperatura_aire": {"buscar": ["temp", "temperatur*", "t2m", "tmax", "tmin", "tmed", "tmean"], "excluir": ["f", "fahrenheit", "k", "kelvin"], "unidad": "°C", "min": -30, "max": 55, "salto_max": 20, "horas_sin_cambio": 24, "fuente": "Provisorio, sin referencia"},
+    "humedad_suelo_fraccion": {"buscar": ["gwettop", "gwetroot", "gwetprof"], "unidad": "fraccion 0-1", "min": 0, "max": 1, "salto_max": 0.5, "fuente": "Provisorio, sin referencia"},
+    "humedad_suelo": {"buscar": ["humedad suelo", "soil moisture", "moisture", "soil humidity", "soil wetness", "vwc", "swc"], "unidad": "0-1 o %", "min": 0, "max": 100, "salto_max": 50, "fuente": "Provisorio, sin referencia"},
+    "humedad_especifica": {"buscar": ["qv2m", "humedad especifica", "specific humidity"], "unidad": "g/kg", "min": 0, "max": 40, "salto_max": 15, "horas_sin_cambio": 24, "fuente": "Provisorio, sin referencia"},
+    "humedad_hoja": {"buscar": ["humedad hoja", "mojado foliar", "leaf wetness"], "unidad": "%", "min": 0, "max": 100, "salto_max": null, "fuente": "Provisorio, sin referencia"},
+    "humedad_relativa": {"buscar": ["humedad", "humidity", "hum", "rh", "rh2m"], "unidad": "%", "min": 0, "max": 100, "salto_max": 70, "horas_sin_cambio": 48, "fuente": "Provisorio, sin referencia"},
+    "evapotranspiracion": {"buscar": ["evapotrans*", "eto", "et0", "etp"], "unidad": "mm", "min": 0, "max": 20, "salto_max": null, "fuente": "Provisorio, sin referencia"},
+    "precipitacion": {"buscar": ["precip*", "prectot*", "lluvia", "rain", "rainfall", "pluv*"], "unidad": "mm", "min": 0, "max": 500, "salto_max": null, "fuente": "Provisorio, sin referencia"},
+    "viento_direccion": {"buscar": ["direccion viento", "viento direccion", "wind dir*", "wd2m", "wd10m"], "unidad": "grados", "min": 0, "max": 360, "salto_max": null, "fuente": "Provisorio, sin referencia"},
+    "viento_velocidad": {"buscar": ["viento", "wind", "ws2m", "ws10m", "windspeed", "rafaga", "gust", "ff"], "unidad": "m/s o km/h", "min": 0, "max": 250, "salto_max": null, "horas_sin_cambio": 48, "fuente": "Provisorio, sin referencia"},
+    "tension_vapor": {"buscar": ["tension vapor", "vapor pressure", "vpd", "tesion vapor"], "unidad": "hPa o kPa", "min": 0, "max": 100, "salto_max": null, "fuente": "Provisorio, sin referencia"},
+    "presion_atmosferica": {"buscar": ["presion", "pressure", "pnm"], "unidad": "kPa o hPa", "min": 50, "max": 1100, "salto_max": 60, "horas_sin_cambio": 24, "fuente": "Provisorio, sin referencia"},
+    "radiacion": {"buscar": ["radiacion", "radiation", "irradian*", "allsky", "solar"], "excluir": ["neta", "net"], "unidad": "MJ/m2 o W/m2", "min": -10, "max": 1600, "salto_max": null, "fuente": "Provisorio, sin referencia"},
+    "luz": {"buscar": ["lux", "luz", "illumin*", "light"], "unidad": "lux", "min": 0, "max": 200000, "salto_max": null, "fuente": "Provisorio, sin referencia"},
+    "ph": {"buscar": ["ph"], "unidad": "pH", "min": 0, "max": 14, "salto_max": 3, "fuente": "Provisorio, sin referencia"},
+    "conductividad": {"buscar": ["conductividad", "conductivity", "ec"], "unidad": "dS/m o uS/cm", "min": 0, "max": 20000, "salto_max": null, "fuente": "Provisorio, sin referencia"},
+    "indice_vegetacion": {"buscar": ["ndvi", "evi", "savi", "ndwi", "ndre"], "unidad": "indice", "min": -1, "max": 1, "salto_max": null, "fuente": "Provisorio, sin referencia"},
+    "co2": {"buscar": ["co2"], "unidad": "ppm", "min": 200, "max": 10000, "salto_max": null, "fuente": "Provisorio, sin referencia"},
+    "nutrientes": {"buscar": ["nitrogen*", "nitrogeno", "fosforo", "phosphorus", "potasio", "potassium"], "unidad": "mg/kg", "min": 0, "max": 5000, "salto_max": null, "fuente": "Provisorio, sin referencia"},
+    "bateria": {"buscar": ["bateria", "battery", "batt", "vbat"], "unidad": "V o %", "min": 0, "max": 100, "salto_max": null, "fuente": "Provisorio, sin referencia"},
+    "senal_radio": {"buscar": ["rssi"], "unidad": "dBm", "min": -150, "max": 0, "salto_max": null, "fuente": "Provisorio, sin referencia"}
+  },
+  "perfiles": {
+    "General": {"descripcion": "Identificación automática de variables por el encabezado de la columna. Aplicable a datos agroclimáticos en general."},
+    "NASA POWER": {
+      "descripcion": "Series diarias de NASA POWER (marca temporal en YEAR y DOY).",
+      "detectar_si_tiene": ["YEAR", "DOY"],
+      "timestamp": {"anio": "YEAR", "dia_del_anio": "DOY"},
+      "variables": {
+        "T2M": {"unidad": "°C", "min": -15, "max": 50, "salto_max": 15, "horas_sin_cambio": 24, "fuente": "Provisorio, sin referencia"},
+        "T2M_MIN": {"unidad": "°C", "min": -20, "max": 40, "salto_max": 15, "horas_sin_cambio": 24, "fuente": "Provisorio, sin referencia"},
+        "T2M_MAX": {"unidad": "°C", "min": -10, "max": 50, "salto_max": 20, "horas_sin_cambio": 24, "fuente": "Provisorio, sin referencia"},
+        "ALLSKY_SFC_LW_DWN": {"unidad": "MJ/m2/dia", "min": 10, "max": 50, "salto_max": 15, "horas_sin_cambio": 24, "fuente": "Provisorio, sin referencia"},
+        "QV2M": {"unidad": "g/kg", "min": 0, "max": 30, "salto_max": 12, "horas_sin_cambio": 24, "fuente": "Provisorio, sin referencia"},
+        "GWETTOP": {"unidad": "fraccion", "min": 0, "max": 1, "salto_max": 0.5, "fuente": "Provisorio, sin referencia"},
+        "PRECTOTCORR": {"unidad": "mm/dia", "min": 0, "max": 400, "salto_max": null, "fuente": "Provisorio, sin referencia"}
+      }
+    }
+  },
+  "coherencias": [
+    {"menor": "punto_rocio", "mayor": "temperatura_aire", "tolerancia": 0.5, "explicacion": "el punto de rocío no puede superar a la temperatura del aire"},
+    {"menor": "Precipitacion_Maxima_30minutos", "mayor": "Precipitacion_Cronologica", "tolerancia": 0.2, "explicacion": "la lluvia de 30 minutos no puede superar a la del día"},
+    {"menor": "Velocidad_Viento_200cm_Media", "mayor": "Velocidad_Viento_Maxima", "tolerancia": 0.1, "explicacion": "el viento medio no puede superar al máximo"}
+  ]
+}

@@ -1,0 +1,25 @@
+[project]
+name = "auditor-sensores"
+version = "0.2.0"
+description = "Auditoria local de datos de sensores agroclimaticos"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "openpyxl>=3.1",
+    "xlrd>=2.0.1",       # Excel 97-2003 (.xls)
+    "defusedxml>=0.7",   # openpyxl lo usa solo: protege ante XML malicioso
+    "fpdf2>=2.7.9",
+]
+
+[dependency-groups]
+analisis = [
+    "ipykernel>=6.0",
+    "matplotlib>=3.8",
+    "nbconvert>=7.0",
+]
+# Solo hace falta para crear la versión portable.
+empaquetar = ["pyinstaller>=6.10"]
+
+[tool.uv]
+# Es una aplicacion que se ejecuta desde su carpeta, no una libreria instalable.
+package = false

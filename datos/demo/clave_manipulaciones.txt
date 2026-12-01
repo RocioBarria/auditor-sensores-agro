@@ -1,0 +1,14 @@
+Manipulaciones introducidas (categoría esperada en la auditoría):
+- NODO-01 20/11 16:40: mensaje recibido dos veces (DUPLICADO_O_REPLAY, copia exacta)
+- NODO-01 20/11 16:40: mensaje recibido dos veces (DUPLICADO_O_REPLAY, copia exacta)
+- NODO-02 20/11 16:40: mensaje recibido dos veces (DUPLICADO_O_REPLAY, copia exacta)
+- NODO-01 21/11 01:00: temperatura 85 °C (FUERA_DE_RANGO)
+- NODO-01: marca temporal 2031-01-01 (ERROR_TIMESTAMP, fecha futura)
+- NODO-01: marca temporal 2026-13-45 (ERROR_TIMESTAMP, no interpretable)
+- NODO-01 22/11 10:20: mensaje truncado en la transmisión (ERROR_FORMATO)
+- NODO-02: lectura con marca 22/11 09:50 insertada fuera de orden (ERROR_TIMESTAMP o duplicado)
+- NODO-01 22/11 18:40: mensaje recibido dos veces (DUPLICADO_O_REPLAY, copia exacta)
+- NODO-01: 24 lecturas de temperatura retransmitidas con marcas nuevas desde 23/11 00:00 (DUPLICADO_O_REPLAY, secuencia idéntica)
+- NODO-02: temperatura constante 18.4 °C durante 30 horas (VALOR_CONGELADO)
+- NODO-03: deriva de +5 °C en tres días respecto de los demás nodos (DISCREPANTE y aviso de posible deriva,
+  con el perfil de demostración que define una discrepancia máxima de 3 °C)
