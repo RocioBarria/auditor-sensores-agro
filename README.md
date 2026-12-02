@@ -46,7 +46,7 @@ No hace falta Python ni internet. Las reglas y los resultados se guardan en esa 
 Como el programa no tiene firma digital, Windows puede mostrar una advertencia la primera vez ("Más información" > "Ejecutar de todas formas"). Para comprobar que el `.zip` no se alteró, se compara su SHA-256 con el publicado junto a la descarga:
 
 ```
-certutil -hashfile AuditorSensore.zip SHA256
+certutil -hashfile AuditorSensores.zip SHA256
 ```
 
 Para generar el portable desde el código (necesita internet la primera vez):
